@@ -51,9 +51,11 @@ void displayQ(){
         cout << "Queue is EMPTY" << endl;
     }
     else{
-        for (int i = 0 ; i <= items; i++)
+       
+        for (int i = 0; i < items; i++)
         {
-            cout << Q[i] <<"  ";
+            cout << Q[i] <<"  "; 
+            front = (front + 1) % SIZE;
         }
     }
 }
